@@ -14,3 +14,4 @@ class Solution:
             freq[prefix_sum] = freq.get(prefix_sum, 0) + 1
 
         return count
+ 
